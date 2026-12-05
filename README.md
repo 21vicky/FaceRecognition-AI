@@ -142,4 +142,17 @@ GitHub: [@21vicky](https://github.com/21vicky)
 
 ---
 
+---
+
+📅 Daily Learning Progress
+
+December 5, 2026
+
+- Continued developing FaceRecognition-AI.
+- Practiced face detection and recognition using Python and OpenCV.
+- Worked on LBPH model training and face classification.
+- Continued learning practical AI and Machine Learning concepts.
+
+⭐ Part of my 30 Days of AI Learning Challenge.
+
 ⭐ Built as part of the 30 Days of AI Learning Challenge.
